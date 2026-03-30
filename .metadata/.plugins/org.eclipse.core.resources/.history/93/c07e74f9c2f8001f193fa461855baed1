@@ -1,0 +1,8 @@
+package com.unknow.homework;
+
+public class classtest {
+	String s1 = "你好";
+	
+	System.out.println(s2.getBytes().length);
+
+}

@@ -1,0 +1,11 @@
+package com.unknow.homework;
+
+public class classtest {
+	public static void main(String[] arg) {
+	String s1 = "你好";
+	String s2 = new String("你好");
+	
+	System.out.println((s1 == s2));
+
+}
+}
